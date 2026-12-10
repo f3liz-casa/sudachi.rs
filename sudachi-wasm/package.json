@@ -8,7 +8,11 @@
     "pkg/sudachi_wasm_bg.wasm.d.ts",
     "pkg/sudachi_wasm_bg.wasm",
     "pkg/sudachi_wasm.js",
-    "pkg/sudachi_wasm.d.ts"
+    "pkg/sudachi_wasm.d.ts",
+    "pkg/no-modules/sudachi_wasm_bg.wasm",
+    "pkg/no-modules/sudachi_wasm_bg.wasm.d.ts",
+    "pkg/no-modules/sudachi_wasm.js",
+    "pkg/no-modules/sudachi_wasm.d.ts"
   ],
   "repository": {
     "type": "git",

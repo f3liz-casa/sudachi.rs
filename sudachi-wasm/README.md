@@ -24,7 +24,15 @@ wasm-bindgen ../target/wasm32-unknown-unknown/release/sudachi_wasm.wasm \
 wasm-bindgen ../target/wasm32-unknown-unknown/release/sudachi_wasm.wasm \
     --out-dir pkg-node \
     --target nodejs
+
+# Or as a classic script (no ESM): Firefox sandboxes, workers via importScripts, <script>
+wasm-bindgen ../target/wasm32-unknown-unknown/release/sudachi_wasm.wasm \
+    --out-dir pkg/no-modules \
+    --target no-modules
 ```
+
+The published npm package ships this classic-script build under `pkg/no-modules/`.
+It defines a global `wasm_bindgen` (call `await wasm_bindgen({ module_or_path: bytes })`, then use `wasm_bindgen.<export>`).
 
 ## JavaScript API
 
