@@ -103,6 +103,12 @@ jobs:
             --out-dir pkg \
             --target web \
             --typescript
+          # Classic-script build (no ESM import/export/import.meta).
+          # Exposes a global `wasm_bindgen`; usable in Cu.evalInSandbox, importScripts, <script>.
+          wasm-bindgen ../target/wasm32-unknown-unknown/release/sudachi_wasm.wasm \
+            --out-dir pkg/no-modules \
+            --target no-modules \
+            --typescript
           # Copy package.json to pkg directory
           cp package.json pkg/
           ls -la pkg
